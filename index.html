@@ -24,6 +24,10 @@ section{padding:9vw 5vw;border-top:1px solid var(--line)}.section-head{display:f
 footer{padding:30px 5vw;display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
 @media(max-width:800px){.navlinks{display:none}.hero,.about,.contact{grid-template-columns:1fr}.hero{min-height:auto;padding-top:18vw}.hero-art{height:55vh}.services{grid-template-columns:1fr 1fr}.workgrid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:25px}}
 @media(max-width:500px){.services{grid-template-columns:1fr}.hero h1{font-size:62px}}
+.hero-art img{width:100%;height:100%;object-fit:cover}.hero-art:after{z-index:1}
+.work{margin:0}.work:before{display:none}.work img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.work:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.85))}.worktext{z-index:1}
+@media(max-width:800px){.nav{flex-wrap:wrap;gap:8px}.navlinks{display:flex;gap:16px;font-size:11px}.workgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -40,7 +44,7 @@ footer{padding:30px 5vw;display:flex;justify-content:space-between;font-size:12p
     <a class="btn dark" href="#work">View our work</a>
     <a class="btn" href="#contact">Work with us</a>
   </div>
-  <div class="hero-art" aria-label="Featured NWTII image placeholder"></div>
+  <div class="hero-art"><img src="IMG_2301.jpeg" alt="Graduate holding a mortarboard, eyes to the camera"></div>
 </header>
 
 <section id="services">
@@ -54,12 +58,12 @@ footer{padding:30px 5vw;display:flex;justify-content:space-between;font-size:12p
 </section>
 
 <section id="work">
-  <div class="section-head"><h2>Selected work.</h2><p>Replace these placeholders with your strongest projects. Each project can later have its own case study page.</p></div>
+  <div class="section-head"><h2>Selected work.</h2><p>Portraits, graduations and stage work.</p></div>
   <div class="workgrid">
-    <a class="work" href="#"><div class="worktext"><h3>Rhythm Syndicates</h3><p>Photography · Content · Production</p></div></a>
-    <a class="work" href="#"><div class="worktext"><h3>INGOMA</h3><p>Photography · Theatre · Production</p></div></a>
-    <a class="work" href="#"><div class="worktext"><h3>Nelson Mandela University</h3><p>Photography · Social Media · Content</p></div></a>
-    <a class="work" href="#"><div class="worktext"><h3>EDHE</h3><p>Communications · Events · Content</p></div></a>
+    <figure class="work"><img src="Ingoma%20Official%20Poster.png" alt="Official poster for Ingoma, an African acapella musical" loading="lazy"><figcaption class="worktext"><h3>INGOMA</h3><p>Theatre · Production · Rhythm Syndicates</p></figcaption></figure>
+    <figure class="work"><img src="IMG_2302.jpeg" alt="Graduate celebrating among seated graduates" loading="lazy"><figcaption class="worktext"><h3>Graduation Day</h3><p>Event photography</p></figcaption></figure>
+    <figure class="work"><img src="IMG_2303.jpeg" alt="Woman in a pink hard hat studying building plans" loading="lazy"><figcaption class="worktext"><h3>Built to Lead</h3><p>Creative portraiture</p></figcaption></figure>
+    <figure class="work"><img src="IMG_2304.jpeg" alt="Studio portrait of a graduate in cap and gown" loading="lazy"><figcaption class="worktext"><h3>The Graduate</h3><p>Portrait photography</p></figcaption></figure>
   </div>
 </section>
 
@@ -78,7 +82,7 @@ footer{padding:30px 5vw;display:flex;justify-content:space-between;font-size:12p
 
 <section id="contact" class="contact">
   <div class="section-head"><div class="kicker">Start a project</div><h2>Let's make something.</h2><p>Tell us what you are working on and what you need.</p></div>
-  <form action="mailto:" method="post" enctype="text/plain">
+  <form action="mailto:Ndlovukaziiwithtwoeyes@outlook.com" method="post" enctype="text/plain">
     <input name="name" placeholder="Name" required>
     <input type="email" name="email" placeholder="Email" required>
     <input name="phone" placeholder="Phone">
@@ -90,5 +94,8 @@ footer{padding:30px 5vw;display:flex;justify-content:space-between;font-size:12p
 </section>
 
 <footer><span>© 2026 NdlovukaziiWithTwoEyes Studios</span><span>Evocation.</span></footer>
+<script>
+document.querySelector("form").addEventListener("submit",function(e){e.preventDefault();var b=Array.from(new FormData(this)).map(function(p){return p[0]+": "+p[1]}).join("\n");location.href=this.getAttribute("action")+"?subject="+encodeURIComponent("Project enquiry")+"&body="+encodeURIComponent(b)});
+</script>
 </body>
 </html>
