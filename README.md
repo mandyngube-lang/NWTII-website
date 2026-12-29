@@ -23,6 +23,6 @@ Languages
 English, isiXhosa, isiZulu and Sepedi
 
 Find me
-Blog: foryourinfo.home.blog
 
+Blog: foryourinfo.home.blog
 Email: Ndlovukaziiwithtwoeyes@outlook.com
